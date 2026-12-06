@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hatched-suspicious {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 45, 32, 0.04),
+    rgba(217, 45, 32, 0.04) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+.dark .hatched-suspicious {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 180, 171, 0.06),
+    rgba(255, 180, 171, 0.06) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}

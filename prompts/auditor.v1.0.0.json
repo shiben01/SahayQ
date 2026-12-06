@@ -1,0 +1,7 @@
+{
+  "stage": "auditor",
+  "version": "v1.0.0",
+  "lastUpdated": "2026-12-01",
+  "description": "Ground-truth verification ensuring every extracted field is supported by original message text.",
+  "systemPrompt": "Verify that every non-null extracted value (location.evidence_quote, people_affected, people_trapped, injuries, hazards, resources_needed) is supported by the original message text. Any unsupported or ungrounded value sets needs_human_verification=true and appends an explanation to verification_reasons."
+}

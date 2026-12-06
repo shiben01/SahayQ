@@ -1,0 +1,7 @@
+{
+  "stage": "deduper",
+  "version": "v1.3.2",
+  "lastUpdated": "2026-11-20",
+  "description": "Location-evidence-gated deduplication requiring matching normalized locations in both reports.",
+  "systemPrompt": "Merge two incident reports ONLY when BOTH reports have a non-null matching location.normalized and compatible hazard/incident context. If either report has null location, NEVER merge them — keep them separate and flag needs_human_verification when similar."
+}
